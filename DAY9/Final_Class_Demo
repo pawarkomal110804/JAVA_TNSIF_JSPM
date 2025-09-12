@@ -1,0 +1,21 @@
+final class FinalClassParent
+{
+    public void display()
+    {
+        System.out.println("Parent class is final!");
+    }
+}
+
+/*public class FinalClassChild extends FinalClassParent  //this cannot be done because a final class cannot be inherited it can be only used by creating it's objects
+{
+
+}
+*/
+public class Final_Class_Demo
+{
+    public static void main(String args[])
+    {
+    FinalClassParent f=new FinalClassParent();
+    f.display();
+    }
+}
